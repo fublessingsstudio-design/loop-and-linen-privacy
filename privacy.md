@@ -1,7 +1,7 @@
 # Privacy Policy — Loop & Linen
 
 **Effective Date:** December 13, 2026  
-**Application:** Loop & Linen (`com.aystudio.looplinen`)  
+**Application:** Loop & Linen (`com.aystudio.looplinencrochet`)  
 **Developer:** AyStudio  
 **Contact:** fublessingsstudio@gmail.com
 
